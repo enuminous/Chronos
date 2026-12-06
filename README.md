@@ -27,6 +27,9 @@
 node --check lab.js
 node --check ui.js
 node run.js > replay.json
-cmp replay.json results/baseline.json
+node verify-replay.js results/baseline.json replay.json
 ```
 Open index.html from the checkout. No dependencies or network calls in lab; sliders, plots, JSON export and derivation links share the calculation engine. Separate mathematical identity, numerical reproduction, physical source and speculative mechanism.
+
+### Replay portability note
+The initial Actions replay [47677016212](https://github.com/enuminous/Chronos/actions/runs/47677016212) ran all assertions but failed byte comparison at line 2736. The original baseline, frozen protocol and failed workflow are retained. The revised comparison requires exact integer counts, keys, array order and all categorical outputs; floating-point outputs use the frozen 1e-9 relative/absolute numerical tolerance. The verifier emits every comparison count and a sample of numerical differences. No scientific acceptance gate was removed. Numerical replay is not byte-identical replay.
