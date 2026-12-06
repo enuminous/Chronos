@@ -24,6 +24,12 @@ jobs:
           node --check chronologos.js
           node run-chronologos.js > chronologos-replay.json
           diff -u results/CHR-007.json chronologos-replay.json
+      - name: CPU-CL/1 instruction set conformance
+        run: |
+          node --check isa/ui.js
+          node isa/test.js > cpu-cl-results.json
+          diff -u results/CPU-CL-1.json cpu-cl-results.json
+          node isa/cli.js roundtrip isa/example.cl 7
       - name: Check experiment index and local links
         run: |
           node -e 'const fs=require("fs"); const h=fs.readFileSync("index.html","utf8"); const list=JSON.parse(h.split("<script id=\"experiment-data\" type=\"application/json\">")[1].split("</script>")[0]); if(list.length!==7||new Set(list.map(x=>x.id)).size!==7)throw Error("index"); for(const e of list)if(!fs.existsSync("research/"+e.id+".md"))throw Error(e.id); console.log("Seven indexed entries PASS")'
@@ -34,3 +40,4 @@ jobs:
             replay.json
             replay-verification.json
             chronologos-replay.json
+            cpu-cl-results.json

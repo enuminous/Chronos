@@ -1,0 +1,9 @@
+{
+  "version": "CPU-CL/1",
+  "status": "PASS",
+  "opcodes": 40,
+  "branchInputStates": 3072,
+  "quantumBasisColumns": 96,
+  "invalidImagesOrSources": 23,
+  "example": "Exact classical rollback and Bell-state uncomputation within 1e-12"
+}

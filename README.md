@@ -15,6 +15,10 @@
 
 **363 deterministic checks passed for the frozen six-lab baseline.** CHR-007 has its own [exact replay ledger](results/CHR-007.json). Its [mathematical companion](research/CHR-007.md) incorporates the January 2025 paper by Matthew Chenoweth Wright and MillieComplex, proves the machine inverse, and derives its information and quantum properties. The analytic results have stated assumptions. CI independently executes the same source, not external replication or peer review.
 
+## ChronoLogos instruction set
+
+[CPU-CL/1 reference and opcode tables](isa/README.md) · [Interactive assembler](isa/index.html) · [Example program](isa/example.cl) · [Conformance ledger](results/CPU-CL-1.json). The versioned 40-opcode profile covers reversible word and bit operations, RAM, paired branches and a three-qubit unitary simulator. Run `node isa/test.js` or open the assembler locally.
+
 ## Findings
 - Relativistic differential aging is established physics.
 - Imposed helical quotient and Gödel circular orbits admit mathematical CTCs; no physical creation.

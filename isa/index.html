@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CPU-CL/1 · ChronoLogos assembler</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui,sans-serif;background:#0a101c;color:#e3edf6}body{margin:0}main{max-width:66rem;margin:auto;padding:2rem 1.25rem 4rem}nav{display:flex;gap:1.5rem}a{color:#79dfd2}h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.12;margin:2rem 0 .6rem}h2{font-size:1.05rem;margin:0 0 .7rem}p{max-width:62ch}section{background:#111e30;border:1px solid #334359;border-radius:.8rem;padding:1.1rem;min-width:0}.panes{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}textarea,pre,input{font: .93rem/1.55 ui-monospace,monospace}textarea{width:100%;box-sizing:border-box;min-height:15.5rem;background:#08111e;color:inherit;border:1px solid #40526b;padding:.8rem;border-radius:.4rem}pre{min-height:1.2rem;white-space:pre-wrap;overflow-wrap:anywhere}button,input{background:#192b43;border:1px solid #54687f;color:inherit;border-radius:.4rem;padding:.4rem .7rem}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,textarea:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #79dfd2;outline-offset:2px}.controls{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}input{width:5rem}#status{min-height:1.5rem;color:#8be7d9}dt{color:#b8c7d6}dd{margin:.2rem 0 .85rem;font-family:ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer}small{color:#bac6d3}@media(max-width:45rem){.panes{grid-template-columns:1fr}}
+</style></head><body><main>
+<nav><a href="../index.html#CHR-007">Chronos lab</a><a href="README.md">Instruction reference</a></nav>
+<h1>ChronoLogos assembler</h1><p>Assemble a CPU-CL/1 program, inspect its state, and reverse individual instructions. The example writes a byte to RAM and prepares a Bell state.</p>
+<div class="panes"><section><h2><label for="source">Assembly source</label></h2>
+<textarea id="source" spellcheck="false">XORI r0, 3
+XORI r1, 5
+ADD  r1, r0
+STX  r1, r2, 255
+LDX  r3, r2, 255
+QH   q0
+QCX  q0, q1</textarea>
+<div class="controls"><button id="build">Assemble and reset</button><button id="back">Step backward</button><button id="next">Step forward</button></div>
+<p class="controls"><label for="ticks">Signed steps</label><input type="number" id="ticks" min="-10000" max="10000" step="1" value="7"><button id="run">Run steps</button></p>
+<p id="status" role="status"></p><details><summary>Encoded bytes</summary><pre id="bytes"></pre></details></section>
+<section><h2>Machine state</h2><dl><dt>Next instruction</dt><dd id="pc"></dd><dt>Registers (unsigned bytes)</dt><dd id="registers"></dd><dt>Nonzero RAM</dt><dd id="memory"></dd><dt>Quantum amplitudes · q2 q1 q0</dt><dd id="quantum"></dd></dl><small>Amplitudes below 10⁻¹² are hidden in this display.</small></section></div>
+</main><script src="cpu-cl.js"></script><script src="ui.js"></script></body></html>
