@@ -19,12 +19,18 @@ jobs:
           node run.js > replay.json
           node verify-replay.js results/baseline.json replay.json > replay-verification.json
           cat replay-verification.json
+      - name: ChronoLogos exact replay
+        run: |
+          node --check chronologos.js
+          node run-chronologos.js > chronologos-replay.json
+          diff -u results/CHR-007.json chronologos-replay.json
       - name: Check experiment index and local links
         run: |
-          node -e 'const fs=require("fs"); const h=fs.readFileSync("index.html","utf8"); const list=JSON.parse(h.split("<script id=\"experiment-data\" type=\"application/json\">")[1].split("</script>")[0]); if(list.length!==6||new Set(list.map(x=>x.id)).size!==6)throw Error("index"); for(const e of list)if(!fs.existsSync("research/"+e.id+".md"))throw Error(e.id); console.log("Six indexed entries PASS")'
+          node -e 'const fs=require("fs"); const h=fs.readFileSync("index.html","utf8"); const list=JSON.parse(h.split("<script id=\"experiment-data\" type=\"application/json\">")[1].split("</script>")[0]); if(list.length!==7||new Set(list.map(x=>x.id)).size!==7)throw Error("index"); for(const e of list)if(!fs.existsSync("research/"+e.id+".md"))throw Error(e.id); console.log("Seven indexed entries PASS")'
       - uses: actions/upload-artifact@v4
         with:
           name: CHRONOS-BASELINE-001
           path: |
             replay.json
             replay-verification.json
+            chronologos-replay.json

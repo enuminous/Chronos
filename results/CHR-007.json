@@ -1,0 +1,39 @@
+{
+  "id": "CHR-007",
+  "status": "PASS",
+  "invariantGroups": 10,
+  "states": 192,
+  "signedWalkCases": 9408,
+  "checks": [
+    "forward instruction semantics",
+    "permutation of all 192 states",
+    "both inverse compositions",
+    "signed walks against independently tabulated orbits",
+    "Toffoli and Fredkin truth tables and inverse",
+    "compute, copy, uncompute for two-input AND with arbitrary output bit",
+    "permutation-unitary columns have the identity Gram matrix",
+    "reversal is distinct from equal forward and backward dynamics",
+    "erasure collision",
+    "range and shape rejection"
+  ],
+  "trace": {
+    "start": [
+      0,
+      1,
+      2
+    ],
+    "signedTicks": 3,
+    "reached": [
+      0,
+      3,
+      2
+    ],
+    "recovered": [
+      0,
+      1,
+      2
+    ],
+    "exactRecovery": true
+  },
+  "hardwareEnergy": "UNMEASURED"
+}

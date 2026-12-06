@@ -1,5 +1,5 @@
 # CHRONOS — Temporal Mechanics and Chronology Protection
-**Monolithic LLC / EFMW · December 6, 2026 · AI-assisted.** Six mathematical controls, indexed browser lab and negative-result ledger. No demonstrated past-directed time travel.
+**Monolithic LLC / EFMW · December 6, 2026 · AI-assisted.** Seven indexed labs covering temporal mechanics and reversible computation. No demonstrated past-directed time travel.
 
 [Interactive laboratory](index.html) (clone/download and open locally, or GitHub Pages if enabled) · [Frozen protocol](research/PROTOCOL.json) committed at `3297bdf6f753e36fde81a3b4a898e5715cbde990` · [Results](results/baseline.json) · [Literature](research/SOURCES.md) · [Next gates](research/NEXT.md).
 
@@ -11,8 +11,9 @@
 | [CHR-004 — The consistency loop](research/CHR-004.md) | Finite logical surrogate | 6 | Bounded reproduction PASS |
 | [CHR-005 — The approaching horizon](research/CHR-005.md) | Restricted image-sum proxy | 49 | Proxy PASS; stress/backreaction NOT RUN |
 | [CHR-006 — Can a coherent deformation change causality?](research/CHR-006.md) | Restricted conformal no-go | 190 | Conformal-only creation of CTCs FAIL; general EFMW unresolved |
+| [CHR-007 — ChronoLogos reversible computing](research/CHR-007.md) | Exact finite register machine | 10 invariant groups | All 192 machine states and 9,408 signed trajectories checked. Hardware energy unmeasured. |
 
-**363 deterministic checks passed in authoring execution.** The analytic results have stated assumptions. CI independently executes the same source, not external replication or peer review.
+**363 deterministic checks passed for the frozen six-lab baseline.** CHR-007 has its own [exact replay ledger](results/CHR-007.json). Its [mathematical companion](research/CHR-007.md) incorporates the January 2025 paper by Matthew Chenoweth Wright and MillieComplex, proves the machine inverse, and derives its information and quantum properties. The analytic results have stated assumptions. CI independently executes the same source, not external replication or peer review.
 
 ## Findings
 - Relativistic differential aging is established physics.
@@ -28,6 +29,8 @@ node --check lab.js
 node --check ui.js
 node run.js > replay.json
 node verify-replay.js results/baseline.json replay.json
+node run-chronologos.js > chronologos-replay.json
+diff -u results/CHR-007.json chronologos-replay.json
 ```
 Open index.html from the checkout. No dependencies or network calls in lab; sliders, plots, JSON export and derivation links share the calculation engine. Separate mathematical identity, numerical reproduction, physical source and speculative mechanism.
 
