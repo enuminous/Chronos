@@ -1,0 +1,2774 @@
+{
+  "id": "CHRONOS-BASELINE-001",
+  "status": "PASS_BOUNDED_MODEL_REPRODUCTION",
+  "counts": {
+    "CHR-001": 12,
+    "CHR-002": 84,
+    "CHR-003": 22,
+    "CHR-004": 6,
+    "CHR-005": 49,
+    "CHR-006": 190
+  },
+  "totalChecks": 363,
+  "records": [
+    {
+      "id": "CHR-001",
+      "check": "0.8c trip: six proper years per ten reference years",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "Lorentz factor",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "static clock at 2 Schwarzschild radii",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "rest control",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "reciprocal 0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "reciprocal 0.2",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "reciprocal 0.6",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "reciprocal 0.8",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "reciprocal 0.99",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "reciprocal 0.9999",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "light-speed clock rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-001",
+      "check": "static horizon clock rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -20/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -20/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -19/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -19/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -18/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -18/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -17/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -17/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -16/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -16/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -15/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -15/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -14/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -14/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -13/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -13/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -12/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -12/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -11/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -11/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -10/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -10/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -9/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -9/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -8/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -8/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -7/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -7/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -6/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -6/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -5/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -5/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -4/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -4/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -3/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -3/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -2/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -2/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign -1/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold -1/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 0/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 0/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 1/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 1/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 2/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 2/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 3/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 3/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 4/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 4/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 5/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 5/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 6/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 6/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 7/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 7/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 8/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 8/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 9/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 9/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 10/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 10/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 11/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 11/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 12/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 12/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 13/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 13/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 14/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 14/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 15/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 15/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 16/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 16/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 17/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 17/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 18/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 18/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 19/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 19/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "rational tilt sign 20/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "temporal threshold 20/10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "Godel threshold",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-002",
+      "check": "quotient controls",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "throat radius 0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "NEC violation 0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "analytic ANEC 0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "throat radius 1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "NEC violation 1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "analytic ANEC 1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "throat radius 10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "NEC violation 10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "analytic ANEC 10",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "throat radius 100",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "NEC violation 100",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "analytic ANEC 100",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "throat radius 1000",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "NEC violation 1000",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "analytic ANEC 1000",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "inverse-square scaling",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "Simpson finite ANEC 1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "Simpson finite ANEC 5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "Simpson finite ANEC 20",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "Simpson finite ANEC 100",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "infinite tail",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-003",
+      "check": "strict mouth offset",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-004",
+      "check": "all maps enumerated",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-004",
+      "check": "binomial count",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-004",
+      "check": "identity",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-004",
+      "check": "paired NOT",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-004",
+      "check": "constant",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-004",
+      "check": "malformed map rejected",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.25/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.25/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.25/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.25/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.25/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.25/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.25/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.25/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.25/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.25/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.25/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.25/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.5/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.5/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.5/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.5/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.5/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.5/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.5/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.5/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.5/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 0.5/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 0.5/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 0.5/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 1/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 1/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 1/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 1/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 1/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 1/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 1/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 1/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 1/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 1/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 1/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 1/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 2/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 2/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 2/1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 2/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 2/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 2/0.1",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 2/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 2/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 2/0.01",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "inverse-square scaling 2/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "tail enclosure 2/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "spacelike separation 2/0.001",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-005",
+      "check": "100x at tenfold shrinkage",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/-2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/0/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1.5/2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/-2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/0/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -1/2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/-2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/0/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign -0.5/2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/-2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/0/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0/2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/-2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/0/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 0.5/2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/-2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/0/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1/2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/-2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/0/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/0/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/0/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/0/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/0.7/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/0.7/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/0.7/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/1.4/0",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/1.4/0.25",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "conformal sign 1.5/2/1.4/0.5",
+      "status": "PASS"
+    },
+    {
+      "id": "CHR-006",
+      "check": "unsupported amplitude rejected",
+      "status": "PASS"
+    }
+  ],
+  "data": {
+    "CHR-001": {
+      "twin": {
+        "coordinateTime": 10,
+        "properTime": 6,
+        "difference": 4,
+        "beta": 0.8,
+        "gamma": 1.6666666666666667,
+        "schwarzschildRatio": 0.7071067811865476,
+        "stationaryProperTime": 7.0710678118654755
+      },
+      "series": [
+        {
+          "coordinateTime": 10,
+          "properTime": 10,
+          "difference": 0,
+          "beta": 0,
+          "gamma": 1,
+          "schwarzschildRatio": 0.7071067811865476,
+          "stationaryProperTime": 7.0710678118654755
+        },
+        {
+          "coordinateTime": 10,
+          "properTime": 9.682458365518542,
+          "difference": 0.3175416344814579,
+          "beta": 0.25,
+          "gamma": 1.0327955589886444,
+          "schwarzschildRatio": 0.7071067811865476,
+          "stationaryProperTime": 7.0710678118654755
+        },
+        {
+          "coordinateTime": 10,
+          "properTime": 8.660254037844386,
+          "difference": 1.3397459621556145,
+          "beta": 0.5,
+          "gamma": 1.1547005383792517,
+          "schwarzschildRatio": 0.7071067811865476,
+          "stationaryProperTime": 7.0710678118654755
+        },
+        {
+          "coordinateTime": 10,
+          "properTime": 6.614378277661476,
+          "difference": 3.3856217223385237,
+          "beta": 0.75,
+          "gamma": 1.5118578920369088,
+          "schwarzschildRatio": 0.7071067811865476,
+          "stationaryProperTime": 7.0710678118654755
+        },
+        {
+          "coordinateTime": 10,
+          "properTime": 4.358898943540673,
+          "difference": 5.641101056459327,
+          "beta": 0.9,
+          "gamma": 2.294157338705618,
+          "schwarzschildRatio": 0.7071067811865476,
+          "stationaryProperTime": 7.0710678118654755
+        },
+        {
+          "coordinateTime": 10,
+          "properTime": 1.4106735979665892,
+          "difference": 8.58932640203341,
+          "beta": 0.99,
+          "gamma": 7.088812050083356,
+          "schwarzschildRatio": 0.7071067811865476,
+          "stationaryProperTime": 7.0710678118654755
+        },
+        {
+          "coordinateTime": 10,
+          "properTime": 0.4471017781221634,
+          "difference": 9.552898221877836,
+          "beta": 0.999,
+          "gamma": 22.36627204212921,
+          "schwarzschildRatio": 0.7071067811865476,
+          "stationaryProperTime": 7.0710678118654755
+        }
+      ]
+    },
+    "CHR-002": {
+      "tilt": [
+        {
+          "tilt": -2,
+          "period": 1,
+          "gxx": -3,
+          "determinant": -1,
+          "inverseGtt": 3,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.7320508075688772,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.9,
+          "period": 1,
+          "gxx": -2.61,
+          "determinant": -1,
+          "inverseGtt": 2.61,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.6155494421403511,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.8,
+          "period": 1,
+          "gxx": -2.24,
+          "determinant": -1,
+          "inverseGtt": 2.24,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.4966629547095767,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.7,
+          "period": 1,
+          "gxx": -1.8899999999999997,
+          "determinant": -1,
+          "inverseGtt": 1.8899999999999997,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.3747727084867518,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.6,
+          "period": 1,
+          "gxx": -1.5600000000000005,
+          "determinant": -1,
+          "inverseGtt": 1.5600000000000005,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.2489995996796799,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.5,
+          "period": 1,
+          "gxx": -1.25,
+          "determinant": -1,
+          "inverseGtt": 1.25,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.118033988749895,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.4,
+          "period": 1,
+          "gxx": -0.9599999999999997,
+          "determinant": -1,
+          "inverseGtt": 0.9599999999999997,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.9797958971132711,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.3,
+          "period": 1,
+          "gxx": -0.6900000000000002,
+          "determinant": -1,
+          "inverseGtt": 0.6900000000000002,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.8306623862918076,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.2,
+          "period": 1,
+          "gxx": -0.43999999999999995,
+          "determinant": -1,
+          "inverseGtt": 0.43999999999999995,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.6633249580710799,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1.1,
+          "period": 1,
+          "gxx": -0.2100000000000002,
+          "determinant": -1,
+          "inverseGtt": 0.2100000000000002,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.4582575694955842,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -1,
+          "period": 1,
+          "gxx": 0,
+          "determinant": -1,
+          "inverseGtt": 0,
+          "closedOrbit": "NULL",
+          "loopProperLength": null,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": -0.9,
+          "period": 1,
+          "gxx": 0.18999999999999995,
+          "determinant": -1,
+          "inverseGtt": -0.18999999999999995,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.8,
+          "period": 1,
+          "gxx": 0.3599999999999999,
+          "determinant": -1,
+          "inverseGtt": -0.3599999999999999,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.7,
+          "period": 1,
+          "gxx": 0.51,
+          "determinant": -1,
+          "inverseGtt": -0.51,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.6,
+          "period": 1,
+          "gxx": 0.64,
+          "determinant": -1,
+          "inverseGtt": -0.64,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.5,
+          "period": 1,
+          "gxx": 0.75,
+          "determinant": -1,
+          "inverseGtt": -0.75,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.4,
+          "period": 1,
+          "gxx": 0.84,
+          "determinant": -1,
+          "inverseGtt": -0.84,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.3,
+          "period": 1,
+          "gxx": 0.91,
+          "determinant": -1,
+          "inverseGtt": -0.91,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.2,
+          "period": 1,
+          "gxx": 0.96,
+          "determinant": -1,
+          "inverseGtt": -0.96,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": -0.1,
+          "period": 1,
+          "gxx": 0.99,
+          "determinant": -1,
+          "inverseGtt": -0.99,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0,
+          "period": 1,
+          "gxx": 1,
+          "determinant": -1,
+          "inverseGtt": -1,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.1,
+          "period": 1,
+          "gxx": 0.99,
+          "determinant": -1,
+          "inverseGtt": -0.99,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.2,
+          "period": 1,
+          "gxx": 0.96,
+          "determinant": -1,
+          "inverseGtt": -0.96,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.3,
+          "period": 1,
+          "gxx": 0.91,
+          "determinant": -1,
+          "inverseGtt": -0.91,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.4,
+          "period": 1,
+          "gxx": 0.84,
+          "determinant": -1,
+          "inverseGtt": -0.84,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.5,
+          "period": 1,
+          "gxx": 0.75,
+          "determinant": -1,
+          "inverseGtt": -0.75,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.6,
+          "period": 1,
+          "gxx": 0.64,
+          "determinant": -1,
+          "inverseGtt": -0.64,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.7,
+          "period": 1,
+          "gxx": 0.51,
+          "determinant": -1,
+          "inverseGtt": -0.51,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.8,
+          "period": 1,
+          "gxx": 0.3599999999999999,
+          "determinant": -1,
+          "inverseGtt": -0.3599999999999999,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 0.9,
+          "period": 1,
+          "gxx": 0.18999999999999995,
+          "determinant": -1,
+          "inverseGtt": -0.18999999999999995,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true
+        },
+        {
+          "tilt": 1,
+          "period": 1,
+          "gxx": 0,
+          "determinant": -1,
+          "inverseGtt": 0,
+          "closedOrbit": "NULL",
+          "loopProperLength": null,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.1,
+          "period": 1,
+          "gxx": -0.2100000000000002,
+          "determinant": -1,
+          "inverseGtt": 0.2100000000000002,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.4582575694955842,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.2,
+          "period": 1,
+          "gxx": -0.43999999999999995,
+          "determinant": -1,
+          "inverseGtt": 0.43999999999999995,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.6633249580710799,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.3,
+          "period": 1,
+          "gxx": -0.6900000000000002,
+          "determinant": -1,
+          "inverseGtt": 0.6900000000000002,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.8306623862918076,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.4,
+          "period": 1,
+          "gxx": -0.9599999999999997,
+          "determinant": -1,
+          "inverseGtt": 0.9599999999999997,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 0.9797958971132711,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.5,
+          "period": 1,
+          "gxx": -1.25,
+          "determinant": -1,
+          "inverseGtt": 1.25,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.118033988749895,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.6,
+          "period": 1,
+          "gxx": -1.5600000000000005,
+          "determinant": -1,
+          "inverseGtt": 1.5600000000000005,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.2489995996796799,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.7,
+          "period": 1,
+          "gxx": -1.8899999999999997,
+          "determinant": -1,
+          "inverseGtt": 1.8899999999999997,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.3747727084867518,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.8,
+          "period": 1,
+          "gxx": -2.24,
+          "determinant": -1,
+          "inverseGtt": 2.24,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.4966629547095767,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 1.9,
+          "period": 1,
+          "gxx": -2.61,
+          "determinant": -1,
+          "inverseGtt": 2.61,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.6155494421403511,
+          "globalTemporalFunction": false
+        },
+        {
+          "tilt": 2,
+          "period": 1,
+          "gxx": -3,
+          "determinant": -1,
+          "inverseGtt": 3,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.7320508075688772,
+          "globalTemporalFunction": false
+        }
+      ],
+      "criticalGodelRadius": 0.881373587019543,
+      "godel": [
+        {
+          "scaledRadius": 0.1,
+          "criticalRadius": 0.881373587019543,
+          "azimuthalNorm": 0.009932709139268995,
+          "circle": "SPACELIKE",
+          "loopProperLength": null
+        },
+        {
+          "scaledRadius": 0.5,
+          "criticalRadius": 0.881373587019543,
+          "azimuthalNorm": 0.19780617342978987,
+          "circle": "SPACELIKE",
+          "loopProperLength": null
+        },
+        {
+          "scaledRadius": 0.880373587019543,
+          "criticalRadius": 0.881373587019543,
+          "azimuthalNorm": 0.002817445960277596,
+          "circle": "SPACELIKE",
+          "loopProperLength": null
+        },
+        {
+          "scaledRadius": 0.881373587019543,
+          "criticalRadius": 0.881373587019543,
+          "azimuthalNorm": 0,
+          "circle": "NULL",
+          "loopProperLength": null
+        },
+        {
+          "scaledRadius": 0.882373587019543,
+          "criticalRadius": 0.881373587019543,
+          "azimuthalNorm": -0.002839446001611081,
+          "circle": "TIMELIKE",
+          "loopProperLength": 0.3348086543335241
+        },
+        {
+          "scaledRadius": 1,
+          "criticalRadius": 0.881373587019543,
+          "azimuthalNorm": -0.5263334134184289,
+          "circle": "TIMELIKE",
+          "loopProperLength": 4.558378033254772
+        },
+        {
+          "scaledRadius": 2,
+          "criticalRadius": 0.881373587019543,
+          "azimuthalNorm": -159.87666232050583,
+          "circle": "TIMELIKE",
+          "loopProperLength": 79.44606749411682
+        }
+      ]
+    },
+    "CHR-003": {
+      "throats": [
+        {
+          "throatMetres": 0.01,
+          "properRadialMetres": 0,
+          "arealRadiusMetres": 0.01,
+          "energyDensityJm3": -4.815453886722423e+46,
+          "radialPressurePa": -4.815453886722423e+46,
+          "radialNullStressJm3": -9.630907773444846e+46,
+          "throatNullStressJm3": -9.630907773444844e+46,
+          "radialANEC_Jm2": -1.512819455422758e+45,
+          "externalLightSeconds": 1,
+          "idealLoopSlackSeconds": 0.9,
+          "kinematicReturnPossible": true
+        },
+        {
+          "throatMetres": 1,
+          "properRadialMetres": 0,
+          "arealRadiusMetres": 1,
+          "energyDensityJm3": -4.815453886722423e+42,
+          "radialPressurePa": -4.815453886722423e+42,
+          "radialNullStressJm3": -9.630907773444846e+42,
+          "throatNullStressJm3": -9.630907773444846e+42,
+          "radialANEC_Jm2": -1.5128194554227579e+43,
+          "externalLightSeconds": 1,
+          "idealLoopSlackSeconds": 0.9,
+          "kinematicReturnPossible": true
+        },
+        {
+          "throatMetres": 10,
+          "properRadialMetres": 0,
+          "arealRadiusMetres": 10,
+          "energyDensityJm3": -4.815453886722422e+40,
+          "radialPressurePa": -4.815453886722422e+40,
+          "radialNullStressJm3": -9.630907773444845e+40,
+          "throatNullStressJm3": -9.630907773444846e+40,
+          "radialANEC_Jm2": -1.512819455422758e+42,
+          "externalLightSeconds": 1,
+          "idealLoopSlackSeconds": 0.9,
+          "kinematicReturnPossible": true
+        },
+        {
+          "throatMetres": 100,
+          "properRadialMetres": 0,
+          "arealRadiusMetres": 100,
+          "energyDensityJm3": -4.815453886722422e+38,
+          "radialPressurePa": -4.815453886722422e+38,
+          "radialNullStressJm3": -9.630907773444845e+38,
+          "throatNullStressJm3": -9.630907773444846e+38,
+          "radialANEC_Jm2": -1.5128194554227578e+41,
+          "externalLightSeconds": 1,
+          "idealLoopSlackSeconds": 0.9,
+          "kinematicReturnPossible": true
+        },
+        {
+          "throatMetres": 1000,
+          "properRadialMetres": 0,
+          "arealRadiusMetres": 1000,
+          "energyDensityJm3": -4.815453886722422e+36,
+          "radialPressurePa": -4.815453886722422e+36,
+          "radialNullStressJm3": -9.630907773444844e+36,
+          "throatNullStressJm3": -9.630907773444846e+36,
+          "radialANEC_Jm2": -1.512819455422758e+40,
+          "externalLightSeconds": 1,
+          "idealLoopSlackSeconds": 0.9,
+          "kinematicReturnPossible": true
+        }
+      ],
+      "quadrature": [
+        {
+          "cutoff": 1,
+          "steps": 40000,
+          "integral": 1.2853981633974392,
+          "exact": 1.2853981633974483,
+          "infinite": 1.5707963267948966,
+          "absError": 9.103828801926284e-15
+        },
+        {
+          "cutoff": 5,
+          "steps": 40000,
+          "integral": 1.5657084592527217,
+          "exact": 1.5657084592527082,
+          "infinite": 1.5707963267948966,
+          "absError": 1.354472090042691e-14
+        },
+        {
+          "cutoff": 20,
+          "steps": 40000,
+          "integral": 1.5707132427936663,
+          "exact": 1.570713242793652,
+          "infinite": 1.5707963267948966,
+          "absError": 1.4210854715202004e-14
+        },
+        {
+          "cutoff": 100,
+          "steps": 40000,
+          "integral": 1.570795660208222,
+          "exact": 1.5707956602082216,
+          "infinite": 1.5707963267948966,
+          "absError": 4.440892098500626e-16
+        }
+      ]
+    },
+    "CHR-004": {
+      "maps": 256,
+      "counts": [
+        81,
+        108,
+        54,
+        12,
+        1
+      ],
+      "expected": [
+        81,
+        108,
+        54,
+        12,
+        1
+      ],
+      "identity": {
+        "map": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "fixedPoints": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "cycles": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "individualClassicalLoopPossible": true
+      },
+      "not": {
+        "map": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "fixedPoints": [],
+        "cycles": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "individualClassicalLoopPossible": false
+      },
+      "constant": {
+        "map": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixedPoints": [
+          2
+        ],
+        "cycles": [
+          [
+            2
+          ]
+        ],
+        "individualClassicalLoopPossible": true
+      }
+    },
+    "CHR-005": {
+      "series": [
+        {
+          "tau": 1,
+          "rapidity": 0.25,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.06282619975914636,
+          "normalizedSum": 48.72122268004619,
+          "proxy": 48.72122268004619,
+          "tailUpperBound": 7.924304504670958e-7,
+          "relativeTailUpperBound": 1.626458464868609e-8
+        },
+        {
+          "tau": 0.1,
+          "rapidity": 0.25,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.0006282619975914637,
+          "normalizedSum": 48.72122268004619,
+          "proxy": 4872.122268004618,
+          "tailUpperBound": 0.00007924304504670957,
+          "relativeTailUpperBound": 1.626458464868609e-8
+        },
+        {
+          "tau": 0.01,
+          "rapidity": 0.25,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.000006282619975914636,
+          "normalizedSum": 48.72122268004619,
+          "proxy": 487212.2268004619,
+          "tailUpperBound": 0.007924304504670958,
+          "relativeTailUpperBound": 1.626458464868609e-8
+        },
+        {
+          "tau": 0.001,
+          "rapidity": 0.25,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 6.282619975914635e-8,
+          "normalizedSum": 48.72122268004619,
+          "proxy": 48721222.68004619,
+          "tailUpperBound": 0.7924304504670959,
+          "relativeTailUpperBound": 1.626458464868609e-8
+        },
+        {
+          "tau": 1,
+          "rapidity": 0.5,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.25525193041276156,
+          "normalizedSum": 11.242805868119104,
+          "proxy": 11.242805868119104,
+          "tailUpperBound": 3.904347250839071e-14,
+          "relativeTailUpperBound": 3.4727516392598347e-15
+        },
+        {
+          "tau": 0.1,
+          "rapidity": 0.5,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.002552519304127616,
+          "normalizedSum": 11.242805868119104,
+          "proxy": 1124.2805868119103,
+          "tailUpperBound": 3.90434725083907e-12,
+          "relativeTailUpperBound": 3.4727516392598347e-15
+        },
+        {
+          "tau": 0.01,
+          "rapidity": 0.5,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.000025525193041276158,
+          "normalizedSum": 11.242805868119104,
+          "proxy": 112428.05868119103,
+          "tailUpperBound": 3.9043472508390705e-10,
+          "relativeTailUpperBound": 3.4727516392598347e-15
+        },
+        {
+          "tau": 0.001,
+          "rapidity": 0.5,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 2.5525193041276156e-7,
+          "normalizedSum": 11.242805868119104,
+          "proxy": 11242805.868119106,
+          "tailUpperBound": 3.904347250839071e-8,
+          "relativeTailUpperBound": 3.4727516392598347e-15
+        },
+        {
+          "tau": 1,
+          "rapidity": 1,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 1.0861612696304876,
+          "normalizedSum": 2.373201467029786,
+          "proxy": 2.373201467029786,
+          "tailUpperBound": 1.866761161045316e-28,
+          "relativeTailUpperBound": 7.866003737902992e-29
+        },
+        {
+          "tau": 0.1,
+          "rapidity": 1,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.010861612696304878,
+          "normalizedSum": 2.373201467029786,
+          "proxy": 237.32014670297855,
+          "tailUpperBound": 1.8667611610453157e-26,
+          "relativeTailUpperBound": 7.866003737902992e-29
+        },
+        {
+          "tau": 0.01,
+          "rapidity": 1,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.00010861612696304878,
+          "normalizedSum": 2.373201467029786,
+          "proxy": 23732.014670297856,
+          "tailUpperBound": 1.8667611610453158e-24,
+          "relativeTailUpperBound": 7.866003737902992e-29
+        },
+        {
+          "tau": 0.001,
+          "rapidity": 1,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.0000010861612696304876,
+          "normalizedSum": 2.373201467029786,
+          "proxy": 2373201.4670297857,
+          "tailUpperBound": 1.866761161045316e-22,
+          "relativeTailUpperBound": 7.866003737902992e-29
+        },
+        {
+          "tau": 1,
+          "rapidity": 2,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 5.524391382167262,
+          "normalizedSum": 0.40580031394937793,
+          "proxy": 0.40580031394937793,
+          "tailUpperBound": 8.051922953291742e-57,
+          "relativeTailUpperBound": 1.9842081626127547e-56
+        },
+        {
+          "tau": 0.1,
+          "rapidity": 2,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.05524391382167263,
+          "normalizedSum": 0.40580031394937793,
+          "proxy": 40.580031394937784,
+          "tailUpperBound": 8.051922953291741e-55,
+          "relativeTailUpperBound": 1.9842081626127547e-56
+        },
+        {
+          "tau": 0.01,
+          "rapidity": 2,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.0005524391382167262,
+          "normalizedSum": 0.40580031394937793,
+          "proxy": 4058.003139493779,
+          "tailUpperBound": 8.051922953291742e-53,
+          "relativeTailUpperBound": 1.9842081626127547e-56
+        },
+        {
+          "tau": 0.001,
+          "rapidity": 2,
+          "imagesEachSide": 64,
+          "firstImageSeparationSquared": 0.000005524391382167261,
+          "normalizedSum": 0.40580031394937793,
+          "proxy": 405800.313949378,
+          "tailUpperBound": 8.051922953291743e-51,
+          "relativeTailUpperBound": 1.9842081626127547e-56
+        }
+      ],
+      "scope": "Unnormalized image-sum proxy, not stress tensor."
+    },
+    "CHR-006": {
+      "samples": 189,
+      "examples": [
+        {
+          "tilt": 0.5,
+          "period": 1,
+          "gxx": 0.75,
+          "determinant": -1,
+          "inverseGtt": -0.75,
+          "closedOrbit": "SPACELIKE",
+          "loopProperLength": null,
+          "globalTemporalFunction": true,
+          "omega": 3.6271070494910655,
+          "conformalOrbitNorm": 9.866929161350837,
+          "conformalTimeGradientNorm": -0.05700861846696289,
+          "preservesCausalSign": true
+        },
+        {
+          "tilt": 1,
+          "period": 1,
+          "gxx": 0,
+          "determinant": -1,
+          "inverseGtt": 0,
+          "closedOrbit": "NULL",
+          "loopProperLength": null,
+          "globalTemporalFunction": false,
+          "omega": 3.6271070494910655,
+          "conformalOrbitNorm": 0,
+          "conformalTimeGradientNorm": 0,
+          "preservesCausalSign": true
+        },
+        {
+          "tilt": 1.5,
+          "period": 1,
+          "gxx": -1.25,
+          "determinant": -1,
+          "inverseGtt": 1.25,
+          "closedOrbit": "TIMELIKE",
+          "loopProperLength": 1.118033988749895,
+          "globalTemporalFunction": false,
+          "omega": 3.6271070494910655,
+          "conformalOrbitNorm": -16.44488193558473,
+          "conformalTimeGradientNorm": 0.09501436411160481,
+          "preservesCausalSign": true
+        }
+      ],
+      "scope": "Positive conformal ansatz; no EFMW-derived metric."
+    }
+  },
+  "claimBoundary": "No new physical mechanism; no demonstrated past time travel; no general chronology protection proof."
+}

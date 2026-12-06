@@ -1,0 +1,27 @@
+name: Chronos baseline replay
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax and deterministic replay
+        run: |
+          node --check lab.js
+          node --check ui.js
+          node run.js > replay.json
+          cmp replay.json results/baseline.json
+      - name: Check experiment index and local links
+        run: |
+          node -e 'const fs=require("fs"); const h=fs.readFileSync("index.html","utf8"); const list=JSON.parse(h.split("<script id=\"experiment-data\" type=\"application/json\">")[1].split("</script>")[0]); if(list.length!==6||new Set(list.map(x=>x.id)).size!==6)throw Error("index"); for(const e of list)if(!fs.existsSync("research/"+e.id+".md"))throw Error(e.id); console.log("Six indexed entries PASS")'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CHRONOS-BASELINE-001
+          path: replay.json
