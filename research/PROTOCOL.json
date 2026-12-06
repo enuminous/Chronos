@@ -1,0 +1,34 @@
+{
+  "id": "CHRONOS-BASELINE-001",
+  "date": "2026-12-06",
+  "status": "FROZEN_EXPLORATORY_BASELINE",
+  "scope": "Six executable mathematical controls; known results or explicit toy surrogates, not hardware or new physics.",
+  "experiments": [
+    {
+      "id": "CHR-001",
+      "gate": "Special-relativistic proper-time integral; inertial twin segment test; stationary Schwarzschild clock ratios; domain rejection at horizon and light speed."
+    },
+    {
+      "id": "CHR-002",
+      "gate": "Flat helical spatial quotient: exact integer tilt threshold and determinant; Godel circular-curve norm at radii on both sides of asinh(1); distinguish a closed causal orbit from realizability."
+    },
+    {
+      "id": "CHR-003",
+      "gate": "Zero-redshift Ellis/Morris-Thorne wormhole b=r0^2/r; throat NEC negative; dimensionless radial ANEC integral checked against analytic finite interval and infinite limit; idealized mouth offset inequality."
+    },
+    {
+      "id": "CHR-004",
+      "gate": "Enumerate all 256 deterministic maps on four states; check fixed-point counts against combinatorial formula, reject paradoxical NOT; identify stationary distributions are not individual classical trajectories."
+    },
+    {
+      "id": "CHR-005",
+      "gate": "Milne boost quotient equal-tau image separation, positive scalar image-sum proxy; analytic tail bound and tau^-2 scaling; no renormalized stress tensor or backreaction computed."
+    },
+    {
+      "id": "CHR-006",
+      "gate": "Positive conformal deformation preserves causal signs and existing CTCs; global temporal function on subcritical helical quotient survives; reject degenerate conformal factor. Generic surrogate only, not derived EFMW dynamics."
+    }
+  ],
+  "method": "Deterministic JavaScript shared by browser and Node. Numeric tolerance 1e-9 relative/absolute unless stated. Preserve numerical domain and distinguish exact analytic reasoning from regression tests.",
+  "release": "PASS is reproduction of stated model properties only. No claim of novel physics, full chronology protection, or past-directed time travel. Source-level replay and external independent review distinct."
+}
